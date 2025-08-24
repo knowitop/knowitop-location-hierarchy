@@ -1,4 +1,4 @@
-# knowitop-location-hierarchy/1.0.0
+# knowitop-location-hierarchy/1.1.0
 
 ## Иерархия расположений для Combodo iTop
 
